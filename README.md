@@ -91,17 +91,11 @@ Once running at `https://localhost`, the following endpoints are available:
 
 
 | Method | Endpoint | Description |
-
 | --- | --- | --- |
-
 | `GET` | `/` | Main Frontend (served via Nginx/Flask) |
-
 | `GET` | `/api/health` | Health check (reports DB and Redis status) |
-
 | `GET` | `/api/tasks` | List all tasks |
-
 | `POST` | `/api/tasks` | Create a new task |
-
 | `PATCH` | `/api/tasks/<id>/done` | Mark a specific task as completed |
 
 
